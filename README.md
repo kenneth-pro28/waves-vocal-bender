@@ -62,3 +62,4 @@ Set the pitch range correctly on day one and leave the formant alone until the p
 Waves Vocal Bender is a plugin by Waves Audio Ltd. Windows is a trademark of Microsoft Corporation. This page is an independent write up and is not affiliated with or endorsed by either company.
 
 <!-- m:a26a646790 -->
+
